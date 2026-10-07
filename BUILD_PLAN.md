@@ -63,3 +63,9 @@ Not yet tried / not yet ruled out:
 - Local only, unpushed: solar system + 3 tuning passes (ec3a79f, f39055c, b8119e5, b3afb9b, 69cf380). Awaiting user "deploy".
 - Background: many python http.server instances running (8753/8761/8762/8763/8770/8781/8792) — all serve the live working dir, 8792 is the most recently started. Kill stragglers on wrapup.
 - BLOCKED on: user does not see tuning-pass-3 textures rendered — see "Current bug" section above. Not pushed to origin.
+
+## 2026-10-07 content update (local commit, not pushed)
+- EEN entry: sub now "AI Engineer", period ends "Present". Exact title needs user confirmation.
+- Added moons: anilist-continue (from repo CLAUDE.md, no README exists) and outlier (from README).
+- Vyoma experience body cut to one line pointing at the project moon.
+- index.html already said "AI Engineer"; no change needed.

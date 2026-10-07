@@ -52,9 +52,9 @@ export const NODES = [
   {
     id: 'een', type: 'experience', size: 0.52, color: 0xc1440e,
     orbit: { radius: 1.5, angle0: 0, speed: 0.28 },
-    label: 'Eagle Eye Networks', sub: 'AI Engineering Intern',
+    label: 'Eagle Eye Networks', sub: 'AI Engineer',
     title: 'Eagle Eye Networks',
-    period: 'Jun 2026 · present — Bengaluru',
+    period: 'Jun 2026 · Present — Bengaluru',
     body: [
       'Video surveillance at cloud scale. I work on the retrieval backend that lets people search hours of CCTV footage with plain language.',
       'Cut query latency on the Elasticsearch multi-vector retrieval pipeline by more than 40%.',
@@ -112,9 +112,7 @@ export const NODES = [
     title: 'Vyoma Linguistic Labs',
     period: 'May 2026 · present',
     body: [
-      'Building BHAI-Se-Poocho: an AI system that maps real professional situations onto wisdom from Indian Knowledge System scriptures, starting with the Arthashastra.',
-      'The retrieval problem here is a semantic bridge, not a keyword match — mapping a modern situation to the ancient framework passage that actually applies before anything gets retrieved.',
-      'Working on extending the system toward Sanskrit-first retrieval: indexing original Sanskrit source text directly rather than English paraphrase.',
+      'Building BHAI-Se-Poocho, a RAG system over Indian Knowledge System scriptures. Full write-up on the Vyoma project moon.',
     ],
     tech: ['FastAPI', 'ChromaDB', 'RAG', 'Sanskrit NLP'],
     links: [],
@@ -265,6 +263,38 @@ export const NODES = [
     ],
     tech: ['Python', 'Narrative graph design', 'Terminal UI'],
     links: [{ label: 'GitHub', url: 'https://github.com/suprxsidh/velanthor-rpg' }],
+  },
+
+  {
+    id: 'anilist', type: 'project', size: 0.42, color: 0x4fa3c7,
+    orbit: { radius: 5.1, angle0: 290, speed: 0.08 },
+    label: 'anilist-continue', sub: 'Continue watching and reading',
+    title: 'anilist-continue',
+    period: '2026',
+    body: [
+      'A unified anime and manga tracker: one dashboard for what you are watching and reading, synced through AniList. A thin AniList client for the web and for Android, with no backend.',
+      'Username only. No API keys, no OAuth. Cards link out to the official source for each title, so it stays a launcher and not a player.',
+      'The webapp is vanilla HTML, CSS, and JS with no build step. The Android app is Kotlin and Compose.',
+    ],
+    tech: ['Kotlin', 'Compose', 'AniList GraphQL', 'Vanilla JS'],
+    links: [
+      { label: 'GitHub', url: 'https://github.com/suprxsidh/anilist-continue' },
+      { label: 'Webapp', url: 'https://suprxsidh.github.io/anilist-continue/' },
+    ],
+  },
+  {
+    id: 'outlier', type: 'project', size: 0.4, color: 0x7a9fd1,
+    orbit: { radius: 5.4, angle0: 335, speed: 0.075 },
+    label: 'Outlier', sub: 'Offline social deduction · Android',
+    title: 'Outlier: Sample Space',
+    period: '2026',
+    body: [
+      'A fully offline, Android-only social deduction game in the undercover party-game style. One device, passed around the table.',
+      'Defaults to 7 players with 2 undercovers and 1 Mr White, configurable from 4 to 15. Ships 650 family-friendly word pairs. All game state stays on the device.',
+      'Open source under MIT. Signed APKs build and publish through GitHub Actions and Releases.',
+    ],
+    tech: ['Kotlin', 'Jetpack Compose', 'Android'],
+    links: [{ label: 'GitHub', url: 'https://github.com/suprxsidh/outlier' }],
   },
 
   // ---- Education ----
