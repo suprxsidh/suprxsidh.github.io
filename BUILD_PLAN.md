@@ -69,3 +69,6 @@ Not yet tried / not yet ruled out:
 - Added moons: anilist-continue (from repo CLAUDE.md, no README exists) and outlier (from README).
 - Vyoma experience body cut to one line pointing at the project moon.
 - index.html already said "AI Engineer"; no change needed.
+
+## 2026-10-07 trim pass (local commit, not pushed)
+- Removed anilist-continue moon; Vyoma project body cut to 2 sentences; EEN sub is "Software Engineer" (index.html headline stays "AI Engineer").

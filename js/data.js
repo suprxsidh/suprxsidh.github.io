@@ -52,7 +52,7 @@ export const NODES = [
   {
     id: 'een', type: 'experience', size: 0.52, color: 0xc1440e,
     orbit: { radius: 1.5, angle0: 0, speed: 0.28 },
-    label: 'Eagle Eye Networks', sub: 'AI Engineer',
+    label: 'Eagle Eye Networks', sub: 'Software Engineer',
     title: 'Eagle Eye Networks',
     period: 'Jun 2026 · Present — Bengaluru',
     body: [
@@ -217,9 +217,8 @@ export const NODES = [
     title: 'Vyoma — BHAI-Se-Poocho',
     period: '2026',
     body: [
-      'An AI system that maps real professional situations onto wisdom from Indian Knowledge System scriptures, starting with the Arthashastra. Describe a problem and it finds the passage that actually applies, not just the one with matching keywords.',
-      'The hard part isn’t retrieval, it’s the semantic bridge: mapping "my boss is micromanaging me" to raja-amatya power dynamics before anything gets retrieved.',
-      'Extending to Sanskrit-first retrieval next: indexing original Sanskrit source text directly, so the authoritative layer is the scripture itself, not an English paraphrase.',
+      'An AI system that runs RAG over Indian Knowledge System scriptures, starting with the Arthashastra. Describe a work problem and it finds the passage that applies.',
+      'The key idea is the semantic bridge: it maps "my boss is micromanaging me" to raja-amatya power dynamics before retrieval.',
     ],
     tech: ['FastAPI', 'ChromaDB', 'RAG', 'React', 'Sanskrit NLP'],
     links: [],
@@ -265,23 +264,6 @@ export const NODES = [
     links: [{ label: 'GitHub', url: 'https://github.com/suprxsidh/velanthor-rpg' }],
   },
 
-  {
-    id: 'anilist', type: 'project', size: 0.42, color: 0x4fa3c7,
-    orbit: { radius: 5.1, angle0: 290, speed: 0.08 },
-    label: 'anilist-continue', sub: 'Continue watching and reading',
-    title: 'anilist-continue',
-    period: '2026',
-    body: [
-      'A unified anime and manga tracker: one dashboard for what you are watching and reading, synced through AniList. A thin AniList client for the web and for Android, with no backend.',
-      'Username only. No API keys, no OAuth. Cards link out to the official source for each title, so it stays a launcher and not a player.',
-      'The webapp is vanilla HTML, CSS, and JS with no build step. The Android app is Kotlin and Compose.',
-    ],
-    tech: ['Kotlin', 'Compose', 'AniList GraphQL', 'Vanilla JS'],
-    links: [
-      { label: 'GitHub', url: 'https://github.com/suprxsidh/anilist-continue' },
-      { label: 'Webapp', url: 'https://suprxsidh.github.io/anilist-continue/' },
-    ],
-  },
   {
     id: 'outlier', type: 'project', size: 0.4, color: 0x7a9fd1,
     orbit: { radius: 5.4, angle0: 335, speed: 0.075 },
