@@ -37,7 +37,7 @@ export const NODES = [
     period: 'Bengaluru · Chennai',
     body: [
       'I\'m a chemical engineer turned ML engineer. At Brivo I design the ranking and evaluation behind natural-language video search. On my own I study how models store what they know, most recently by reproducing ROME model editing on transformer world models.',
-      'B.Tech from IIT Madras, class of 2026. Currently working on ranking algorithms and evaluation for natural-language video search at Brivo (formerly Eagle Eye Networks).',
+      'B.Tech from IIT Madras, class of 2026.',
       'This site is a small solar system because my work orbits a few fixed ideas. Every moon is real work; drag, click, and explore.',
     ],
     tech: [],
