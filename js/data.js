@@ -36,7 +36,7 @@ export const NODES = [
     title: 'Suprasidh',
     period: 'Bengaluru · Chennai',
     body: [
-      'I build retrieval systems, agents, and knowledge graphs. Most of my work lives where language models meet structured knowledge: GraphRAG frameworks, multi-agent pipelines, and models that run on local hardware.',
+      'I\'m a chemical engineer turned ML engineer. At Brivo I design the ranking and evaluation behind natural-language video search. On my own I study how models store what they know, most recently by reproducing ROME model editing on transformer world models.',
       'B.Tech from IIT Madras, class of 2026. Currently working on ranking algorithms and evaluation for natural-language video search at Brivo (formerly Eagle Eye Networks).',
       'This site is a small solar system because my work orbits a few fixed ideas. Every moon is real work; drag, click, and explore.',
     ],
@@ -61,6 +61,32 @@ export const NODES = [
       'Built the evaluation stack: a 600-query ground-truth set over 1.3M frames and pre-registered experiments with significance tests.',
     ],
     tech: ['CLIP', 'Rank fusion', 'Evaluation', 'Python'],
+    links: [],
+  },
+  {
+    id: 'danone', type: 'experience', size: 0.46, color: 0xe08850,
+    orbit: { radius: 2.0, angle0: 100, speed: 0.22 },
+    label: 'Danone', sub: 'Digital Operations Intern',
+    title: 'Danone',
+    period: 'May 2025 · Nov 2025 — Hybrid',
+    body: [
+      'Led the factory project to cut barcode rejections on 3 packaging lines at the Lalru factory. Re-engineered camera placement, lighting and carton design (over 80% fewer false rejections), and automated QC reporting (40% faster analysis).',
+      'Prototyped an on-premise factory assistant on CPU-only hardware: LoRA fine-tuning of an open-source LLM on SOPs plus a Neo4j knowledge graph. Presented a 3-phase roadmap to factory leadership.',
+      'Awarded a pre-placement offer.',
+    ],
+    tech: ['Neo4j', 'GraphRAG', 'LoRA', 'Python'],
+    links: [],
+  },
+  {
+    id: 'vyomalabs', type: 'experience', size: 0.44, color: 0xcf8b3d,
+    orbit: { radius: 3.3, angle0: 150, speed: 0.13 },
+    label: 'Vyoma Linguistic Labs', sub: 'Volunteer',
+    title: 'Vyoma Linguistic Labs',
+    period: 'May 2026 · Jul 2026 — volunteer',
+    body: [
+      'Volunteer AI developer on Sanskrit knowledge retrieval: BHAI-Se-Poocho, a RAG system over Indian Knowledge System scriptures. Full write-up on the Vyoma project moon.',
+    ],
+    tech: ['FastAPI', 'ChromaDB', 'RAG', 'Sanskrit NLP'],
     links: [],
   },
   {
@@ -91,34 +117,22 @@ export const NODES = [
     tech: ['LatentSync', 'GFPGAN', 'PyTorch'],
     links: [],
   },
-  {
-    id: 'danone', type: 'experience', size: 0.46, color: 0xe08850,
-    orbit: { radius: 2.0, angle0: 100, speed: 0.22 },
-    label: 'Danone', sub: 'Digital Operations Intern',
-    title: 'Danone',
-    period: 'May 2025 · Nov 2025 — Hybrid',
-    body: [
-      'Led the factory project to cut barcode rejections on 3 packaging lines at the Lalru factory. Re-engineered camera placement, lighting and carton design (over 80% fewer false rejections), and automated QC reporting (40% faster analysis).',
-      'Prototyped an on-premise factory assistant on CPU-only hardware: LoRA fine-tuning of an open-source LLM on SOPs plus a Neo4j knowledge graph. Presented a 3-phase roadmap to factory leadership.',
-      'Awarded a pre-placement offer.',
-    ],
-    tech: ['Neo4j', 'GraphRAG', 'LoRA', 'Python'],
-    links: [],
-  },
-  {
-    id: 'vyomalabs', type: 'experience', size: 0.44, color: 0xcf8b3d,
-    orbit: { radius: 3.3, angle0: 150, speed: 0.13 },
-    label: 'Vyoma Linguistic Labs', sub: 'Volunteer',
-    title: 'Vyoma Linguistic Labs',
-    period: 'May 2026 · Jul 2026 — volunteer',
-    body: [
-      'Volunteer AI developer on Sanskrit knowledge retrieval: BHAI-Se-Poocho, a RAG system over Indian Knowledge System scriptures. Full write-up on the Vyoma project moon.',
-    ],
-    tech: ['FastAPI', 'ChromaDB', 'RAG', 'Sanskrit NLP'],
-    links: [],
-  },
 
   // ---- Projects ----
+  {
+    id: 'rome', type: 'project', size: 0.48, color: 0x4a8fc4,
+    orbit: { radius: 5.0, angle0: 285, speed: 0.08 },
+    label: 'ROME on World Models', sub: 'Model-editing reproduction',
+    title: 'Reproducing ROME on Transformer World Models',
+    period: 'Nov 2026',
+    body: [
+      'An independent reproduction of ROME (Meng et al., 2022): causal tracing and rank-one MLP editing on GPT-2 (CounterFact, 500 cases: efficacy 100%, paraphrase 99%).',
+      'Then tested whether the paper’s claims hold for 6-layer world models trained on three simulated worlds, including a lane-crossing world of my own design. 3 seeds, with pass criteria fixed before the multi-seed runs.',
+      'Localisation and specificity transferred, but ROME’s edge over fine-tuning did not. The layer causal tracing pointed to was never the best layer to edit, and edits fixed single cases rather than whole rules.',
+    ],
+    tech: ['PyTorch', 'Causal tracing', 'Model editing', 'World models'],
+    links: [{ label: 'GitHub', url: 'https://github.com/suprxsidh/rome-reproduction-world-models' }],
+  },
   {
     id: 'chemgpt', type: 'project', size: 0.5, color: 0x2f6690,
     orbit: { radius: 1.5, angle0: 0, speed: 0.26 },
@@ -163,7 +177,7 @@ export const NODES = [
     orbit: { radius: 2.7, angle0: 156, speed: 0.17 },
     label: 'Content Engine', sub: 'Multi-agent video pipeline',
     title: 'Automated GenAI Content Engine',
-    period: 'Jul 2025 · Nov 2025',
+    period: 'Jul 2025 · Dec 2025',
     body: [
       'A multi-agent pipeline (LLM scripting, TTS, word-level subtitles, assembly, upload) that cut production time by over 90%.',
       'About 1,180 Shorts published across 3 channels (about 88,000 views), which gave a real engagement dataset from YouTube Analytics.',
@@ -265,20 +279,6 @@ export const NODES = [
   },
 
   {
-    id: 'rome', type: 'project', size: 0.48, color: 0x4a8fc4,
-    orbit: { radius: 5.0, angle0: 285, speed: 0.08 },
-    label: 'ROME on World Models', sub: 'Model-editing reproduction',
-    title: 'Reproducing ROME on Transformer World Models',
-    period: 'Nov 2026',
-    body: [
-      'An independent reproduction of ROME (Meng et al., 2022): causal tracing and rank-one MLP editing on GPT-2 (CounterFact, 500 cases: efficacy 100%, paraphrase 99%).',
-      'Then tested whether the paper’s claims hold for 6-layer world models trained on three simulated worlds, including a lane-crossing world of my own design. 3 seeds, with pass criteria fixed before the multi-seed runs.',
-      'Localisation and specificity transferred, but ROME’s edge over fine-tuning did not. The layer causal tracing pointed to was never the best layer to edit, and edits fixed single cases rather than whole rules.',
-    ],
-    tech: ['PyTorch', 'Causal tracing', 'Model editing', 'World models'],
-    links: [{ label: 'GitHub', url: 'https://github.com/suprxsidh/rome-reproduction-world-models' }],
-  },
-  {
     id: 'outlier', type: 'project', size: 0.4, color: 0x7a9fd1,
     orbit: { radius: 5.4, angle0: 335, speed: 0.075 },
     label: 'Outlier', sub: 'Offline social deduction · Android',
@@ -353,7 +353,7 @@ export const NODES = [
     title: 'Systems',
     period: '',
     body: ['Languages and infrastructure I ship with.'],
-    tech: ['Python', 'C++', 'Go', 'Bash', 'SQL', 'Docker', 'AWS', 'Azure', 'Databricks', 'Tailscale', 'Git'],
+    tech: ['Python', 'C++', 'Go', 'TypeScript', 'SQL', 'Bash', 'Docker', 'AWS', 'Azure', 'Databricks', 'Tailscale', 'Git'],
     links: [],
   },
 ];
