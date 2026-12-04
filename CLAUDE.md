@@ -8,7 +8,7 @@ Personal portfolio: an interactive 3D solar system — sun = "Suprasidh", planet
 - Design tokens in `css/style.css` `:root`: obsidian #0a0a0c, champagne #c9a86a, ivory #ece4d6. Fonts: Space Grotesk (display, token `--display`, no italic), Instrument Sans (body), Spline Sans Mono (labels/data).
 - No em-dashes in user-facing copy (user rule).
 - List mode must stay in feature parity with the graph: it renders from the same `data.js` and is the fallback for mobile (<768px), reduced-motion, no-WebGL, and the header toggle. Mode choice persists in `localStorage['view-mode']`.
-- `legacy/index-2025.html` = old site, keep frozen. Resume served from `assets/resume.pdf` (copy of "Grad Resume.pdf").
+- `legacy/index-2025.html` = old site, keep frozen. Resume served from `assets/resume.pdf` (copy of the final CV, Masters 27 Suprasidh_Das_CV.pdf).
 
 ## Working knowledge
 - Layout is orbital: `PLANETS` + per-node `orbit {radius, angle0, speed}` in `data.js`, all hand-set (no runtime randomness). Scene-side offsets: moon render size = `size*0.72`, moon orbit radius = `planet.size*0.8 + orbit.radius`.

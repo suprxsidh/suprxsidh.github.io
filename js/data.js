@@ -32,12 +32,12 @@ export const PLANETS = [
 export const NODES = [
   {
     id: 'me', type: 'me', size: 1.5,
-    label: 'Suprasidh', sub: 'AI Engineer',
+    label: 'Suprasidh', sub: 'ML & search',
     title: 'Suprasidh',
     period: 'Bengaluru · Chennai',
     body: [
       'I build retrieval systems, agents, and knowledge graphs. Most of my work lives where language models meet structured knowledge: GraphRAG frameworks, multi-agent pipelines, and models that run on local hardware.',
-      'B.Tech from IIT Madras, class of 2026. Currently doing AI engineering at Eagle Eye Networks.',
+      'B.Tech from IIT Madras, class of 2026. Currently working on ranking algorithms and evaluation for natural-language video search at Brivo (formerly Eagle Eye Networks).',
       'This site is a small solar system because my work orbits a few fixed ideas. Every moon is real work; drag, click, and explore.',
     ],
     tech: [],
@@ -52,25 +52,25 @@ export const NODES = [
   {
     id: 'een', type: 'experience', size: 0.52, color: 0xc1440e,
     orbit: { radius: 1.5, angle0: 0, speed: 0.28 },
-    label: 'Eagle Eye Networks', sub: 'Software Engineer',
-    title: 'Eagle Eye Networks',
+    label: 'Brivo', sub: 'SDE I · video search',
+    title: 'Brivo (formerly Eagle Eye Networks)',
     period: 'Jun 2026 · Present — Bengaluru',
     body: [
-      'Video surveillance at cloud scale. I work on the retrieval backend that lets people search hours of CCTV footage with plain language.',
-      'Cut query latency on the Elasticsearch multi-vector retrieval pipeline by more than 40%.',
-      'Fine-tune vision-language models to pull metadata and spatial context out of camera frames, and design cross-modal rank fusion with a custom golden dataset to keep accuracy honest.',
+      'Natural-language search over CCTV footage at cloud scale. I work on how results are ranked and how we know they are right.',
+      'Designed the z-score fusion algorithm that is now the default production ranking, and trained the query router that ships with it.',
+      'Built the evaluation stack: a 600-query ground-truth set over 1.3M frames and pre-registered experiments with significance tests.',
     ],
-    tech: ['Elasticsearch', 'VLMs', 'Python', 'Rank fusion'],
+    tech: ['CLIP', 'Rank fusion', 'Evaluation', 'Python'],
     links: [],
   },
   {
     id: 'blueocean', type: 'experience', size: 0.46, color: 0xd2691e,
     orbit: { radius: 2.5, angle0: 200, speed: 0.18 },
-    label: 'Blue Ocean', sub: 'AI Architect',
+    label: 'Blue Ocean', sub: 'Freelance',
     title: 'Blue Ocean',
-    period: 'Apr 2026 · present — Remote',
+    period: 'Apr 2026 · Jul 2026 — Remote, freelance',
     body: [
-      'Automated venture research. I designed a four-agent system that runs due diligence, landscape mapping, and competitor analysis for VC workflows.',
+      'Automated venture research. Sole developer of a four-agent system that runs due diligence, landscape mapping, and competitor analysis for VC workflows.',
       'Agents execute asynchronously through n8n flows with dynamic routing between them.',
       'Self-correcting validation loops and human-in-the-loop feedback keep hallucinations out of the reports.',
     ],
@@ -80,9 +80,9 @@ export const NODES = [
   {
     id: 'hypergro', type: 'experience', size: 0.42, color: 0x8b3a1f,
     orbit: { radius: 2.9, angle0: 300, speed: 0.15 },
-    label: 'Hypergro', sub: 'GenAI Intern',
+    label: 'Hypergro', sub: 'Freelance',
     title: 'Hypergro',
-    period: 'Jan 2026 · Mar 2026 — Remote',
+    period: 'Jan 2026 · Mar 2026 — Remote, freelance',
     body: [
       'Hyper-personalized video ads. Built a LatentSync pipeline that lip-syncs a viewer’s own name into base footage.',
       'Integrated GFPGAN facial restoration to remove artifacts and hold broadcast-level clarity.',
@@ -94,13 +94,13 @@ export const NODES = [
   {
     id: 'danone', type: 'experience', size: 0.46, color: 0xe08850,
     orbit: { radius: 2.0, angle0: 100, speed: 0.22 },
-    label: 'Danone', sub: 'AI Operations Intern',
+    label: 'Danone', sub: 'Digital Operations Intern',
     title: 'Danone',
     period: 'May 2025 · Nov 2025 — Hybrid',
     body: [
-      'Where I got serious about knowledge graphs. Architected a Neo4j GraphRAG framework that extracts semantics from operating procedures, lifting query resolution by 60%.',
-      'Fine-tuned LLMs with LoRA adapters on constrained hardware so everything could run locally.',
-      'Automated QC reporting pipelines: 80% fewer false rejections, 40% faster analysis.',
+      'Led the factory project to cut barcode rejections on 3 packaging lines at the Lalru factory. Re-engineered camera placement, lighting and carton design (over 80% fewer false rejections), and automated QC reporting (40% faster analysis).',
+      'Prototyped an on-premise factory assistant on CPU-only hardware: LoRA fine-tuning of an open-source LLM on SOPs plus a Neo4j knowledge graph. Presented a 3-phase roadmap to factory leadership.',
+      'Awarded a pre-placement offer.',
     ],
     tech: ['Neo4j', 'GraphRAG', 'LoRA', 'Python'],
     links: [],
@@ -108,11 +108,11 @@ export const NODES = [
   {
     id: 'vyomalabs', type: 'experience', size: 0.44, color: 0xcf8b3d,
     orbit: { radius: 3.3, angle0: 150, speed: 0.13 },
-    label: 'Vyoma Linguistic Labs', sub: 'AI/RAG Engineering Intern',
+    label: 'Vyoma Linguistic Labs', sub: 'Volunteer',
     title: 'Vyoma Linguistic Labs',
-    period: 'May 2026 · present',
+    period: 'May 2026 · Jul 2026 — volunteer',
     body: [
-      'Building BHAI-Se-Poocho, a RAG system over Indian Knowledge System scriptures. Full write-up on the Vyoma project moon.',
+      'Volunteer AI developer on Sanskrit knowledge retrieval: BHAI-Se-Poocho, a RAG system over Indian Knowledge System scriptures. Full write-up on the Vyoma project moon.',
     ],
     tech: ['FastAPI', 'ChromaDB', 'RAG', 'Sanskrit NLP'],
     links: [],
@@ -165,10 +165,10 @@ export const NODES = [
     title: 'Automated GenAI Content Engine',
     period: 'Jul 2025 · Nov 2025',
     body: [
-      'An end-to-end pipeline that produced 15 videos a day with local LLMs, TTS, and dynamic video assembly.',
-      'A multi-agent layer A/B tested content strategies against each other, cutting production time by over 90%.',
+      'A multi-agent pipeline (LLM scripting, TTS, word-level subtitles, assembly, upload) that cut production time by over 90%.',
+      'About 1,180 Shorts published across 3 channels (about 88,000 views), which gave a real engagement dataset from YouTube Analytics.',
     ],
-    tech: ['Multi-agent', 'Local LLMs', 'TTS', 'ffmpeg'],
+    tech: ['Multi-agent', 'LLMs', 'TTS', 'ffmpeg'],
     links: [],
   },
   {
@@ -265,6 +265,20 @@ export const NODES = [
   },
 
   {
+    id: 'rome', type: 'project', size: 0.48, color: 0x4a8fc4,
+    orbit: { radius: 5.0, angle0: 285, speed: 0.08 },
+    label: 'ROME on World Models', sub: 'Model-editing reproduction',
+    title: 'Reproducing ROME on Transformer World Models',
+    period: 'Nov 2026',
+    body: [
+      'An independent reproduction of ROME (Meng et al., 2022): causal tracing and rank-one MLP editing on GPT-2 (CounterFact, 500 cases: efficacy 100%, paraphrase 99%).',
+      'Then tested whether the paper’s claims hold for 6-layer world models trained on three simulated worlds, including a lane-crossing world of my own design. 3 seeds, with pass criteria fixed before the multi-seed runs.',
+      'Localisation and specificity transferred, but ROME’s edge over fine-tuning did not. The layer causal tracing pointed to was never the best layer to edit, and edits fixed single cases rather than whole rules.',
+    ],
+    tech: ['PyTorch', 'Causal tracing', 'Model editing', 'World models'],
+    links: [{ label: 'GitHub', url: 'https://github.com/suprxsidh/rome-reproduction-world-models' }],
+  },
+  {
     id: 'outlier', type: 'project', size: 0.4, color: 0x7a9fd1,
     orbit: { radius: 5.4, angle0: 335, speed: 0.075 },
     label: 'Outlier', sub: 'Offline social deduction · Android',
@@ -288,8 +302,8 @@ export const NODES = [
     period: 'Nov 2022 · May 2026 — Chennai',
     body: [
       'B.Tech in Chemical Engineering, CGPA 9.01 of 10.',
-      'Thesis: symbolic regression with PySR over 200+ simulation datasets to derive interpretable pressure-drop correlations for packed beds, matching empirical models on predictive performance.',
-      'Coursework spans machine learning, deep learning, DSA, optimization, and numerical methods.',
+      'Thesis (grade A): symbolic regression with PySR for pressure-drop modelling in packed beds, using Buckingham-Pi dimensionless groups as priors. It recovered known laws (the Ergun constants 150 and 1.75) from noisy synthetic data.',
+      'Coursework includes machine learning, digital video processing, multivariate data analysis, scientific computing, and probability and statistics.',
     ],
     tech: ['PySR', 'Symbolic regression'],
     links: [],
@@ -353,7 +367,7 @@ export const EDGES = [
   ['hypergro', 'contentengine'],// generative video
   ['skills-ai', 'kai'],
   ['skills-ai', 'vyoma'],       // RAG lineage
-  ['vyomalabs', 'vyoma'],       // internship -> the product built there
+  ['vyomalabs', 'vyoma'],       // volunteer work -> the product built there
   ['skills-sys', 'fintrack'],
   ['iitm', 'chemgpt'],          // chemE + AI
 ];
